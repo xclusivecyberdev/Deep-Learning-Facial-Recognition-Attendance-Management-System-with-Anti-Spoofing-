@@ -1,0 +1,45 @@
+MIT License
+
+Copyright (c) 2024 Facial Recognition Attendance System
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ETHICAL USE NOTICE:
+
+This software is designed for authorized use in attendance management, access
+control, and security applications. Users of this software must:
+
+1. Obtain proper consent from all individuals whose biometric data is collected
+2. Comply with all applicable local, state, and federal privacy laws and regulations
+   including but not limited to GDPR, CCPA, BIPA, and other biometric privacy laws
+3. Implement appropriate data protection and security measures
+4. Use the system ethically and responsibly
+5. Provide clear opt-out mechanisms where legally required
+6. Maintain transparency about data collection and usage
+7. Ensure data is only used for stated and legitimate purposes
+8. Implement data retention and deletion policies as required by law
+
+The developers and contributors of this software are not responsible for any
+misuse or illegal use of this system. Users are solely responsible for ensuring
+their use of this software complies with all applicable laws and regulations.
+
+By using this software, you acknowledge and agree to use it in an ethical and
+legal manner, respecting the privacy and rights of all individuals.
